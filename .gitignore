@@ -1,0 +1,16 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets: never commit these
+.env
+.env.local
+.env.*.local
+
+# Local test emails, test output, and design screenshots
+.email-outbox/
+test-results/
+playwright-report/
+design-evidence/
+*.zip
